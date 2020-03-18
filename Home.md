@@ -6,7 +6,7 @@ Kelebihan Memakai Node.js
 2.Node.js mampu menangani ribuan koneksi bersamaan dengan penggunaan resource minimum untuk setiap prosesnya
 3.Node.js sangat diandalkan terutama untuk membuat aplikasi real-time
 
-- 
+- https://github.com/miaasriyani/Instalasi-NodeJS-pada-Ubuntu-versi-18/wiki
 
 
 
