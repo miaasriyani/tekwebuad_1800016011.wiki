@@ -1,0 +1,2 @@
+Langkah-Langkahnya:
+1. Membuat projek baru angular dengan perintah "ng new buku-alamat" kemudian dengan perintah "ng serve"![]((https://user-images.githubusercontent.com/62319615/79933221-a1484a00-8479-11ea-8867-156cf62d9d76.png))
